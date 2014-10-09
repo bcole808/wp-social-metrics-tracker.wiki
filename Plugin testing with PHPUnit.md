@@ -1,5 +1,4 @@
 
-
 # Setup
 
 In order to run tests on your local machine, you need these things:
