@@ -1,4 +1,3 @@
-
 # Setup
 
 In order to run tests on your local machine, you need these things:
@@ -18,9 +17,9 @@ Create a MySQL database on the same local server you are using for development. 
 ## 3. Create the test WordPress installation
 Run this command:
 ```
-bash bin/install-wp-tests.sh DB_NAME DB_USER DB_PASS DB_SERVER WP_VERSION
+bash tests/bin/install-wp-tests.sh DB_NAME DB_USER DB_PASS DB_SERVER WP_VERSION
 ```
 Example:
 ```
-bash bin/install-wp-tests.sh wordpress_test username password 127.0.0.1:8889 latest
+bash tests/bin/install-wp-tests.sh wordpress_test username password 127.0.0.1:8889 latest
 ```
