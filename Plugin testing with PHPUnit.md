@@ -21,5 +21,5 @@ bash tests/bin/install-wp-tests.sh DB_NAME DB_USER DB_PASS DB_SERVER WP_VERSION
 ```
 Example:
 ```
-bash tests/bin/install-wp-tests.sh wordpress_test username password 127.0.0.1:8889 latest
+bash tests/bin/install-wp-tests.sh wordpress_test test test 127.0.0.1:8889 latest
 ```
