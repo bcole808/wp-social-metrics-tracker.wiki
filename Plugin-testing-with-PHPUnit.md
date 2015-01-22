@@ -9,8 +9,8 @@ In order to run tests on your local machine, you need these things:
 
 
 ## 0. Install Grunt
-First, run `npm install -g grunt-cli` to install the Grunt CLI globally. 
-
+Install node.js
+Run `npm install -g grunt-cli` to install the Grunt CLI globally. 
 Run `npm install` to load all necessary dependancies for this project. 
 
 ## 1. Install PHPUnit
